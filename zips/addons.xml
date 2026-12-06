@@ -82,7 +82,7 @@
     </extension>
 </addon>
 
-<addon id="plugin.video.urdudramas" name="Urdu Dramas" version="1.1.0" provider-name="Sharad">
+<addon id="plugin.video.urdudramas" name="Urdu Dramas" version="1.2.0" provider-name="Sharad">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="plugin.video.youtube" version="6.8.0"/>
@@ -93,10 +93,11 @@
     <extension point="xbmc.service" library="service.py"/>
     <extension point="xbmc.addon.metadata">
         <summary lang="en_GB">Urdu dramas from the official channels on YouTube, organised by drama</summary>
-        <description lang="en_GB">Full episodes of Urdu dramas from the official TV channels on YouTube (HUM TV, ARY Digital, Har Pal Geo, Express TV, Green Entertainment and more), grouped by drama and in episode order, with posters, ratings and plots from TMDb. Airing Now, Popular, Best and Latest lists, browse by channel, search, Recent searches, Continue Watching, resume where you stopped and automatic next episode. Teasers, promos, OSTs and clip compilations are filtered out. PTV is excluded. Plays through Kodi's YouTube add-on. Needs a free YouTube Data API key; a TMDb key is reused from your other add-ons if present.</description>
+        <description lang="en_GB">Full episodes of Urdu dramas from the official TV channels on YouTube (HUM TV, ARY Digital, Har Pal Geo, Express TV, Green Entertainment and more), grouped by drama and in episode order, with posters, ratings and plots from TMDb. Airing Now, Popular, Best and Latest lists, browse by channel, search, Recent searches, Continue Watching, resume where you stopped and automatic next episode, and copying your YouTube sign-in to other Shields through your Premiumize cloud. Teasers, promos, OSTs and clip compilations are filtered out. PTV is excluded. Plays through Kodi's YouTube add-on. Needs a free YouTube Data API key; a TMDb key is reused from your other add-ons if present.</description>
         <platform>all</platform>
         <license>MIT</license>
-        <news>1.1.0 - Search now keeps your recent searches (long-press to remove one). Episodes resume from where you stopped; long-press an episode to play it from the beginning.
+        <news>1.2.0 - New in settings: "Share sign-in between Shields". Save the YouTube sign-in to your Premiumize cloud (locked with a PIN) and load it on your other Shields. Only the YouTube sign-in is copied, never resume points or searches.
+1.1.0 - Search now keeps your recent searches (long-press to remove one). Episodes resume from where you stopped; long-press an episode to play it from the beginning.
 1.0.1 - PTV channels are left out (not allowed to be watched in India). Other channels unchanged.
 1.0.0 - First version.</news>
         <assets>
